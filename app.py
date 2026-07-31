@@ -1,0 +1,1 @@
+print ("cloud nomad life")
