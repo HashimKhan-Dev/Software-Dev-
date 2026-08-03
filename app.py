@@ -34,3 +34,6 @@ print(donkey)
 
 print("Testing for github to understand how it works") 
 
+num = 1
+num *= 10
+print (num)
